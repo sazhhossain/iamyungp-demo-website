@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Iamyungp — Official</title>
+  <meta name="description" content="Iamyungp — dreamy electronic / lo-fi / indie pop artist. Chill, atmospheric, introspective music.">
+  <meta name="robots" content="index,follow">
+  <link rel="icon" href="" />
+
+  <style>
+    :root{
+      --bg:#060606; --card:#0f0f0f; --accent:#00ff66; --muted:#9aa0a6; --white:#ffffff;
+      --container:1100px;
+    }
+    *{box-sizing:border-box}
+    body{margin:0;font-family:Inter,Arial,Helvetica,sans-serif;background:var(--bg);color:var(--white);-webkit-font-smoothing:antialiased}
+    a{color:var(--accent);text-decoration:none}
+    header{padding:36px 18px;text-align:center;background:linear-gradient(180deg, rgba(0,0,0,0.5), rgba(0,0,0,0.2))}
+    .container{max-width:var(--container);margin:0 auto;padding:0 18px}
+    h1{font-size:34px;margin:0;color:var(--accent)}
+    p.lead{color:var(--muted);margin:8px 0 0}
+
+    /* nav */
+    nav{display:flex;justify-content:center;gap:18px;padding:10px 0}
+    nav a{color:#ddd;font-weight:600}
+
+    /* hero */
+    .hero{display:flex;gap:18px;align-items:center;justify-content:space-between;padding:28px 0}
+    .hero-left{flex:1}
+    .hero-right{flex:0 0 320px;text-align:center}
+    .btn{
+      display:inline-block;padding:10px 18px;border-radius:10px;background:var(--accent);color:#000;font-weight:700;cursor:pointer;border:none;
+    }
+
+    /* sections */
+    section{padding:36px 0}
+    section h2{color:var(--accent);margin-bottom:12px}
+
+    /* music list */
+    .links{display:flex;flex-wrap:wrap;gap:12px;justify-content:center}
+
+    /* gallery carousel (horizontal) */
+    .carousel-wrap{position:relative;max-width:100%;margin:0 auto}
+    .gallery{display:flex;gap:12px;overflow-x:auto;padding:14px;scroll-behavior:smooth}
+    .gallery::-webkit-scrollbar{height:10px}
+    .gallery::-webkit-scrollbar-thumb{background:rgba(255,255,255,0.08);border-radius:6px}
+    .gallery-item{flex:0 0 auto;width:320px;border-radius:12px;overflow:hidden;background:var(--card);box-shadow:0 10px 30px rgba(0,0,0,0.6)}
+    .gallery-item img{width:100%;height:220px;object-fit:cover;display:block;transition:transform .35s ease}
+    .gallery-item:hover img{transform:scale(1.06)}
+    .gallery-caption{padding:10px;color:#cfcfcf;font-size:14px}
+
+    /* controls */
+    .controls{text-align:center;margin-top:14px}
+    .control-btn{background:transparent;border:1px solid rgba(255,255,255,0.06);color:var(--white);padding:8px 12px;border-radius:8px;cursor:pointer}
+
+    /* contact */
+    .contact-card{max-width:680px;margin:0 auto;background:linear-gradient(180deg, rgba(255,255,255,0.02), rgba(255,255,255,0.01));padding:18px;border-radius:10px}
+    .form-row{display:flex;gap:10px;flex-wrap:wrap}
+    input[type="text"],input[type="email"],textarea{width:100%;padding:10px;border-radius:8px;border:1px solid rgba(255,255,255,0.06);background:transparent;color:var(--white);resize:vertical}
+    textarea{min-height:120px}
+    .muted{color:var(--muted);font-size:13px}
+
+    footer{padding:24px;text-align:center;color:var(--muted);font-size:14px}
+
+    /* responsive */
+    @media (max-width:900px){
+      .hero{flex-direction:column;align-items:flex-start}
+      .hero-right{width:100%;text-align:left}
+      .gallery-item{width:260px}
+    }
+    @media (max-width:520px){
+      h1{font-size:26px}
+      .gallery-item{width:180px}
+      .hero-right{order:2}
+    }
+  </style>
+</head>
+<body>
+
+  <header>
+    <div class="container">
+      <h1>Iamyungp</h1>
+      <p class="lead">Dreamy electronic • lo-fi • indie pop — introspective, chill soundscapes.</p>
+    </div>
+  </header>
+
+  <nav class="container">
+    <a href="#music">Music</a>
+    <a href="#about">About</a>
+    <a href="#gallery">Gallery</a>
+    <a href="#contact">Contact</a>
+  </nav>
+
+  <main class="container">
+    <!-- HERO -->
+    <section class="hero" id="home">
+      <div class="hero-left">
+        <h2 style="margin-bottom:6px">New music. New vibes.</h2>
+        <p class="muted">Soft vocals, mellow tones, melancholic yet uplifting melodies — music for reflection.</p>
+        <div style="margin-top:14px">
+          <a class="btn" href="#music">Listen Now</a>
+        </div>
+      </div>
+      <div class="hero-right">
+        <!-- Simple cover placeholder, replace with real cover image path -->
+        <div style="border-radius:10px;overflow:hidden;box-shadow:0 12px 30px rgba(0,0,0,0.6)">
+          <img src="https://via.placeholder.com/320x320?text=Iamyungp" alt="cover" style="display:block;width:100%;height:auto">
+        </div>
+      </div>
+    </section>
+
+    <!-- MUSIC -->
+    <section id="music">
+      <h2>Music</h2>
+      <div class="links">
+        <a class="link" href="https://music.youtube.com/playlist?list=OLAK5uy_mx6EZ59HiuuxZOgPBsbBgQVQCknGfgByM&si=v11LDnJ_nQCzj7OH" target="_blank">🎵 YouTube Playlist</a>
+        <a class="link" href="https://music.youtube.com/channel/UClgyygdxs3co6_ztwAmFauw?si=QzaKEOGewFiyY_0_" target="_blank">📺 YouTube Channel</a>
+        <a class="link" href="https://music.apple.com/us/artist/iamyungp/1237694790" target="_blank">🍏 Apple Music</a>
+      </div>
+
+      <!-- optional YouTube embed (example) -->
+      <div style="margin-top:18px;text-align:center">
+        <iframe width="100%" height="360" src="https://www.youtube.com/embed/dQw4w9WgXcQ" title="YouTube player"
+          frameborder="0" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen style="max-width:900px;border-radius:8px;overflow:hidden"></iframe>
+      </div>
+    </section>
+
+    <!-- ABOUT -->
+    <section id="about">
+      <h2>About</h2>
+      <p>Iamyungp is an up-and-coming artist known for blending a mix of dreamy electronic sounds, lo-fi beats, and indie pop influences. His music often has a chill, atmospheric vibe, with soft vocals and a mellow tone that creates a sense of introspection and relaxation. There’s a subtle blend of melancholic yet uplifting melodies, often backed by ambient sounds that give his tracks a reflective quality. His style has been compared to artists like Joji or Keshi, with an emphasis on emotion-driven soundscapes and deeply personal themes. It’s perfect for listeners looking for music that’s both soothing and thought-provoking.</p>
+    </section>
+
+    <!-- GALLERY -->
+    <section id="gallery" aria-label="Gallery">
+      <h2>Gallery</h2>
+
+      <div class="carousel-wrap">
+        <div class="gallery" id="galleryRow" tabindex="0" aria-label="Image gallery">
+          <!-- Replace images below with Google Drive uc links (already prepared) -->
+          <div class="gallery-item">
+            <img src="https://drive.google.com/uc?export=view&id=1i5Nxo0mGzqqSuIujVabnIe839ht5mT9n" alt="photo1">
+            <div class="gallery-caption">Live Session</div>
+          </div>
+
+          <div class="gallery-item">
+            <img src="https://drive.google.com/uc?export=view&id=13jo5ebYX55MJ-pxKEyF-hhiATqImmW1B" alt="photo2">
+            <div class="gallery-caption">Studio Vibes</div>
+          </div>
+
+          <div class="gallery-item">
+            <img src="https://drive.google.com/uc?export=view&id=1bcOXuweGmw0LYrU_ojQFRiMUkg6G-dOf" alt="photo3">
+            <div class="gallery-caption">Promo Shoot</div>
+          </div>
+
+          <div class="gallery-item">
+            <img src="https://drive.google.com/uc?export=view&id=1rp4gP0cXAzbvv5lVSqkUZfDEQEW9S92v" alt="photo4">
+            <div class="gallery-caption">Behind the Scenes</div>
+          </div>
+
+          <div class="gallery-item">
+            <img src="https://drive.google.com/uc?export=view&id=1Jdoe9myyp6GxlcbtFX8qadWuL7b2jGZx" alt="photo5">
+            <div class="gallery-caption">Cover Art</div>
+          </div>
+
+        </div>
+
+        <div class="controls">
+          <button class="control-btn" onclick="scrollGallery(-1)">◀ Prev</button>
+          <button class="control-btn" onclick="scrollGallery(1)">Next ▶</button>
+        </div>
+      </div>
+
+    </section>
+
+    <!-- CONTACT -->
+    <section id="contact">
+      <h2>Contact</h2>
+
+      <div class="contact-card">
+        <p class="muted">For bookings & enquiries — use the form or email directly: <a href="mailto:Pokrah375633@gmail.com">Pokrah375633@gmail.com</a></p>
+
+        <!-- Replace action with your Formspree endpoint -->
+        <form id="contactForm" action="https://formspree.io/f/YOUR_FORMSPREE_ENDPOINT" method="POST">
+          <div class="form-row">
+            <input type="text" name="name" placeholder="Your name" required>
+          </div>
+          <div class="form-row" style="margin-top:8px">
+            <input type="email" name="_replyto" placeholder="Your email" required>
+          </div>
+          <div style="margin-top:8px">
+            <textarea name="message" placeholder="Your message / booking info" required></textarea>
+          </div>
+          <div style="margin-top:12px;display:flex;gap:10px;align-items:center;flex-wrap:wrap">
+            <button class="btn" type="submit">Send Message</button>
+            <div class="muted">You will receive an email copy via Formspree (set up required).</div>
+          </div>
+        </form>
+
+      </div>
+    </section>
+
+  </main>
+
+  <footer>
+    <div class="container">
+      <p>Follow: <a href="https://instagram.com/Realiamyungp3" target="_blank">@Realiamyungp3</a> • <a href="https://twitter.com/Realiamyungp" target="_blank">@Realiamyungp</a> • <a href="https://facebook.com/Iamyungpworkaholic" target="_blank">Facebook</a></p>
+      <p class="muted">© 2025 Iamyungp</p>
+    </div>
+  </footer>
+
+<script>
+  // Gallery scroll controls + autoplay small helper
+  const gallery = document.getElementById('galleryRow');
+  function scrollGallery(dir){
+    const w = gallery.querySelector('.gallery-item').getBoundingClientRect().width + 12;
+    gallery.scrollBy({left: dir * w, behavior: 'smooth'});
+  }
+
+  // Optional: autoplay horizontal scroll (commented — enable if wanted)
+  // let auto = setInterval(()=> scrollGallery(1), 4000);
+  // gallery.addEventListener('mouseenter', ()=> clearInterval(auto));
+  // gallery.addEventListener('mouseleave', ()=> auto = setInterval(()=> scrollGallery(1),4000));
+
+  // Accessibility: keyboard left/right
+  gallery.addEventListener('keydown', (e)=>{
+    if(e.key === 'ArrowRight') scrollGallery(1);
+    if(e.key === 'ArrowLeft') scrollGallery(-1);
+  });
+
+  // Basic client-side form success handling (Formspree will redirect by default or respond)
+  const form = document.getElementById('contactForm');
+  form.addEventListener('submit', (e)=>{
+    // could show loader here; Formspree handles submission
+    // leave default behavior (POST) which will redirect to Formspree success page unless you setup ajax
+  });
+</script>
+
+</body>
+</html>
